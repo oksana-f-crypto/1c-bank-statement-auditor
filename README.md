@@ -1,9 +1,4 @@
-# 1C Bank Statement Auditor
-
-[English](README.md) | [Русский](README.ru.md)
-
 # 1C Bank Statement Auditor (Rule-Based & GigaChat LLM)
-
 [English](README.md) | [Русский](README.ru.md)
 
 A Python CLI tool for parsing Russian bank statements in the standard 1C exchange format (`1CClientBankExchange`), performing automated balance reconciliation, and categorizing cash flows using both deterministic rules and **GigaChat LLM API**.
