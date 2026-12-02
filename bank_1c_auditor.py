@@ -116,8 +116,8 @@ def build_audit_report(summary, documents, our_account, out_filename):
 
 # --- Запуск ---
 OUR_ACCOUNT = "40807810123200000001"
-bank_summary, docs = parse_1c_statement("Projects/sample_statement_1c.txt")
-res = build_audit_report(bank_summary, docs, OUR_ACCOUNT, "Projects/november_audit.json")
+bank_summary, docs = parse_1c_statement("sample_statement_1c.txt")
+res = build_audit_report(bank_summary, docs, OUR_ACCOUNT, "november_audit.json")
 
 print(f"Всего документов: {res['documents_count']}")
 print(f"Сверка с банком (расхождение по расходам): {res['reconciliation']['expense_diff']} руб.")
